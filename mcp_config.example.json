@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "rmmz": {
+      "command": "node",
+      "args": [
+        "C:/Users/User/Documents/repos/MZMCP-agy/dist/index.js",
+        "--project",
+        "C:/Users/User/Documents/repos/MZMCP-agy/TestMZProject/MCPTestProject"
+      ]
+    }
+  }
+}

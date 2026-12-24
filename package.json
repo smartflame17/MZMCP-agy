@@ -1,0 +1,39 @@
+{
+  "name": "rmmz-mcp",
+  "version": "1.0.0",
+  "description": "Flexible Model Context Protocol (MCP) server for inspecting, editing, and validating RPG Maker MZ projects",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "rmmz-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "rpg-maker-mz",
+    "rmmz",
+    "antigravity"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}

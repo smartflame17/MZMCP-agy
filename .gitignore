@@ -1,1 +1,5 @@
 TestMZProject/**
+node_modules/
+dist/
+.rmmz-mcp-backups/
+*.log
